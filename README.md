@@ -12,7 +12,7 @@ Small sales teams lose deals in spreadsheets and chat threads. This CRM gives ev
 - **Kanban pipeline** with stages configurable per client (drag a card, or use the keyboard-friendly "move to" selector)
 - Tasks and reminders with owner and due date; overdue items highlighted
 - **Custom fields** per client (text, number, date, yes/no, choice), validated on the server
-- Notes on every deal; full activity history
+- Notes on every deal
 - **CSV import/export** with per-row error reporting (all-or-nothing import)
 - Reports: value by stage, pipeline by owner, won/lost and close rate
 - Demo data set for the insurance industry; adaptable to any sector
